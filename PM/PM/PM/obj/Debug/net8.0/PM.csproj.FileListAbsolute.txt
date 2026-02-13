@@ -1,0 +1,14 @@
+C:\Users\TOURAJ OSTOVARI\Desktop\PM\PM\PM\bin\Debug\net8.0\PM.exe
+C:\Users\TOURAJ OSTOVARI\Desktop\PM\PM\PM\bin\Debug\net8.0\PM.deps.json
+C:\Users\TOURAJ OSTOVARI\Desktop\PM\PM\PM\bin\Debug\net8.0\PM.runtimeconfig.json
+C:\Users\TOURAJ OSTOVARI\Desktop\PM\PM\PM\bin\Debug\net8.0\PM.dll
+C:\Users\TOURAJ OSTOVARI\Desktop\PM\PM\PM\bin\Debug\net8.0\PM.pdb
+C:\Users\TOURAJ OSTOVARI\Desktop\PM\PM\PM\obj\Debug\net8.0\PM.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\TOURAJ OSTOVARI\Desktop\PM\PM\PM\obj\Debug\net8.0\PM.AssemblyInfoInputs.cache
+C:\Users\TOURAJ OSTOVARI\Desktop\PM\PM\PM\obj\Debug\net8.0\PM.AssemblyInfo.cs
+C:\Users\TOURAJ OSTOVARI\Desktop\PM\PM\PM\obj\Debug\net8.0\PM.csproj.CoreCompileInputs.cache
+C:\Users\TOURAJ OSTOVARI\Desktop\PM\PM\PM\obj\Debug\net8.0\PM.dll
+C:\Users\TOURAJ OSTOVARI\Desktop\PM\PM\PM\obj\Debug\net8.0\refint\PM.dll
+C:\Users\TOURAJ OSTOVARI\Desktop\PM\PM\PM\obj\Debug\net8.0\PM.pdb
+C:\Users\TOURAJ OSTOVARI\Desktop\PM\PM\PM\obj\Debug\net8.0\PM.genruntimeconfig.cache
+C:\Users\TOURAJ OSTOVARI\Desktop\PM\PM\PM\obj\Debug\net8.0\ref\PM.dll
